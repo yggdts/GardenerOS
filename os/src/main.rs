@@ -8,7 +8,10 @@ mod lang_items;
 mod sbi;
 mod syscall;
 mod trap;
-mod batch;
+//mod batch;
+mod loader;
+mod config;
+mod task;
 
 use core::arch::global_asm;
 
@@ -32,12 +35,10 @@ fn clear_bss() {
 #[unsafe(no_mangle)]
 pub fn rust_main() -> ! {
     clear_bss();
-
-    println!("[Kernel] Hello, world!");
-
+    println!("[kernel] Hello, world!");
     trap::init();
-    batch::init();
-    batch::run_next_app();
+    loader::load_apps();
+    task::run_first_task();
+    panic!("Unreachable in rust_main!");
 }
-
 
