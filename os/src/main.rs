@@ -7,6 +7,8 @@ extern crate alloc;
 
 #[macro_use]
 extern crate bitflags;
+
+#[macro_use]
 mod console;
 mod lang_items;
 mod sbi;
@@ -18,6 +20,7 @@ mod config;
 mod task;
 mod timer;
 mod mm;
+mod sync;
 
 use core::arch::global_asm;
 
