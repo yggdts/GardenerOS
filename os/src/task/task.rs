@@ -5,7 +5,6 @@ use super::{
     pid_alloc,
     KernelStack,
     TaskContext,
-    TaskStatus,
 };
 
 use alloc::sync::{Weak, Arc};
@@ -20,7 +19,6 @@ use crate::mm::{
 
 use crate::config::TRAP_CONTEXT;
 use crate::trap::{TrapContext, trap_handler};
-use crate::task::TaskStatus::*;
 
 #[derive(Copy, Clone, PartialEq)]
 pub enum TaskStatus {

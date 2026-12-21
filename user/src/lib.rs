@@ -50,6 +50,8 @@ pub extern "C" fn _start() -> ! {
         );
     }
     exit(main());
+
+    panic!("Unreachable in _start!");
 }
 
 #[linkage = "weak"]

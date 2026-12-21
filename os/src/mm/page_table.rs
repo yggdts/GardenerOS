@@ -4,6 +4,7 @@ use alloc::vec::Vec;
 use alloc::vec;
 use super::{VirtAddr, StepOne};
 use alloc::string::String;
+use super::PhysAddr;
 
 bitflags! {
     pub struct PTEFlags: u8 {

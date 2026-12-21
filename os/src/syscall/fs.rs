@@ -5,7 +5,8 @@ use crate::task::{
 };
 use crate::sbi::console_getchar;
 
-const FD_STDOUT: usize = 0;
+const FD_STDIN: usize = 0;
+const FD_STDOUT: usize = 1;
 
 pub fn sys_write(
     fd: usize,
